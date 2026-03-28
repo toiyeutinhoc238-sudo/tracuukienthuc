@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra Cứu Kiến Thức Môn Học</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide-static@0.321.0/lib/lucide.min.js"></script>
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Edu<span class="gradient-text">Search</span></h1>
+            <p class="subtitle">Kho kiến thức Giải tích 1 & Đại số tuyến tính</p>
+        </div>
+    </header>
+
+    <main class="main container">
+        <section class="search-section">
+            <div class="search-container glass">
+                <input type="text" id="subjectSearch" placeholder="Tìm kiếm kiến thức (đạo hàm, ma trận...)" />
+                <button class="search-btn">
+                    <i data-lucide="search"></i>
+                </button>
+            </div>
+            <div class="filter-container">
+                <button class="filter-chip active" data-subject="all">Tất cả</button>
+                <button class="filter-chip" data-subject="calculus">Giải tích 1</button>
+                <button class="filter-chip" data-subject="algebra">Đại số tuyến tính</button>
+            </div>
+        </section>
+
+        <section id="results" class="results-grid">
+            <!-- Content will be injected here via JavaScript -->
+            <div class="loading-container">
+                <div class="spinner"></div>
+                <p>Đang tải dữ liệu...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Detail Modal -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-btn">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Antigravity. Thiết kế cho trải nghiệm học tập tối ưu.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
